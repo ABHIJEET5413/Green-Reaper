@@ -1,0 +1,92 @@
+{
+  "green_reaper": {
+    "file": "./models/green_reaper.glb",
+    "source": "blender_cc0_built",
+    "sizeKB": 9206
+  },
+  "prop_bush": {
+    "file": "./models/prop_bush.glb",
+    "source": "blender_cc0_built",
+    "sizeKB": 4431
+  },
+  "prop_coffin_chest": {
+    "file": "./models/prop_coffin_chest.glb",
+    "source": "blender_cc0_built",
+    "sizeKB": 2593
+  },
+  "prop_crypt": {
+    "file": "./models/prop_crypt.glb",
+    "source": "blender_cc0_built",
+    "sizeKB": 5458
+  },
+  "prop_dead_tree_a": {
+    "file": "./models/prop_dead_tree_a.glb",
+    "source": "blender_cc0_built",
+    "sizeKB": 2868
+  },
+  "prop_dead_tree_b": {
+    "file": "./models/prop_dead_tree_b.glb",
+    "source": "blender_cc0_built",
+    "sizeKB": 2866
+  },
+  "prop_iron_fence": {
+    "file": "./models/prop_iron_fence.glb",
+    "source": "blender_cc0_built",
+    "sizeKB": 2790
+  },
+  "prop_lantern_post": {
+    "file": "./models/prop_lantern_post.glb",
+    "source": "blender_cc0_built",
+    "sizeKB": 4135
+  },
+  "prop_moss_rock_a": {
+    "file": "./models/prop_moss_rock_a.glb",
+    "source": "blender_cc0_built",
+    "sizeKB": 507
+  },
+  "prop_moss_rock_b": {
+    "file": "./models/prop_moss_rock_b.glb",
+    "source": "blender_cc0_built",
+    "sizeKB": 476
+  },
+  "prop_stone_bridge": {
+    "file": "./models/prop_stone_bridge.glb",
+    "source": "blender_cc0_built",
+    "sizeKB": 4340
+  },
+  "prop_tombstone_arch": {
+    "file": "./models/prop_tombstone_arch.glb",
+    "source": "blender_cc0_built",
+    "sizeKB": 2319
+  },
+  "prop_tombstone_cross": {
+    "file": "./models/prop_tombstone_cross.glb",
+    "source": "blender_cc0_built",
+    "sizeKB": 2326
+  },
+  "witch_violet": {
+    "file": "./models/witch_violet.glb",
+    "source": "blender_cc0_built",
+    "sizeKB": 3100
+  },
+  "prop_smoke_soul": {
+    "file": "./models/prop_smoke_soul.glb",
+    "source": "blender_cc0_built",
+    "sizeKB": 53
+  },
+  "witch_cyan": {
+    "file": "./models/witch_cyan.glb",
+    "source": "blender_cc0_built",
+    "sizeKB": 540
+  },
+  "witch_yellow": {
+    "file": "./models/witch_yellow.glb",
+    "source": "blender_cc0_built",
+    "sizeKB": 528
+  },
+  "boss_warden": {
+    "file": "./models/boss_warden.glb",
+    "source": "blender_cc0_built",
+    "sizeKB": 4730
+  }
+}

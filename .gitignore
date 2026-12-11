@@ -28,9 +28,9 @@ assets/cc0_blender_studio/
 references/
 *.pdf
 
-# Legacy 2D Art / Duplicate Audio / Intermediate Release Artifacts
+# Legacy 2D Art / Root Duplicate Audio / Intermediate Release Artifacts
 art/
-audio/
+/audio/
 public/assets/*
 !public/assets/smoke_soul.png
 public/models/lod/
