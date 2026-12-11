@@ -1,0 +1,57 @@
+# Dependencies & Build Outputs
+node_modules/
+dist/
+*.tsbuildinfo
+*.log
+
+# QA / Headless Browser Temp Profiles
+.qa_chrome*/
+
+# Android Build Caches, Synced Web Bundle & Local Configs
+android/.gradle/
+android/.kotlin/
+android/build/
+android/app/build/
+android/local.properties
+android/app/src/main/assets/www/
+
+# Signing Secrets (NEVER commit keystores or passwords!)
+android/keystore.properties
+android/*.jks
+android/*.keystore
+*.jks
+*.keystore
+
+# Heavy External Source Downloads & Non-Distributable References
+assets/cc0_polyhaven/
+assets/cc0_blender_studio/
+references/
+*.pdf
+
+# Legacy 2D Art / Duplicate Audio / Intermediate Release Artifacts
+art/
+audio/
+public/assets/*
+!public/assets/smoke_soul.png
+public/models/lod/
+release/*
+!release/GreenReaper-release.apk
+
+# Keep Curated Showcase Screenshots Only
+docs/TASK_LIST.md
+docs/screenshots/*.png
+!docs/screenshots/final_01_menu_20x9_phone.png
+!docs/screenshots/final_03_armory_shop.png
+!docs/screenshots/final_04_boss_warden_closeup.png
+!docs/screenshots/final_05_boss_wavy_ray_combat.png
+!docs/screenshots/final_06_crypt_escape_portal.png
+!docs/screenshots/m1_03_reaper_closeup_3d.png
+!docs/screenshots/m1_04_witch_closeup_3d.png
+!docs/screenshots/m2_02_acid_river_bridge.png
+!docs/screenshots/m2_03_witch_combat_slash.png
+
+# OS / Editor Junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

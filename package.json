@@ -1,0 +1,24 @@
+{
+  "name": "green-reaper",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 5173 --strictPort",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173",
+    "test": "vitest run",
+    "import:assets": "python scripts/import_incoming_assets.py",
+    "sync:android": "node scripts/sync-android-assets.mjs"
+  },
+  "dependencies": {
+    "pixi.js": "^8.9.2",
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "typescript": "^5.8.2",
+    "vite": "^6.3.5",
+    "vitest": "^3.1.4"
+  }
+}
